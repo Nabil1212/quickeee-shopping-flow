@@ -26,3 +26,4 @@ React 18 + Vite, React Router, plain CSS. State: `useReducer` + Context, persist
 Built: all must-haves plus search, wishlist, undo after remove, copy coupon code, coupon terms, failure path (`fail@upi`), remembered payment method, receipt download/share, colour selection, hover image, move-to-wishlist, delivery slots.
 Skipped: saved cards, image swipe. Product art is generated SVG (3 colours x 2 views per product). Drop real photos at `public/img/<id>-<colour>-<1|2>.jpg` (e.g. `p01-black-1.jpg`) and they are used automatically.
 With more time: a Playwright end-to-end test of the whole flow and the skipped items above.
+**Live:** https://quickeee-shopping-flow-seven.vercel.app/
