@@ -84,3 +84,22 @@ fieldset{border:0;padding:0;margin:0}.brandtag{background:#111;color:#fff;border
 .cname{font-size:13px;color:var(--mute)}.sheethead{display:flex;gap:14px;align-items:center;margin-bottom:8px}
 .thumb{width:64px;height:80px;object-fit:cover;border-radius:8px;background:var(--soft)}.sheethead p{margin:2px 0 0;font-weight:700}
 .lbl{margin:14px 0 4px;font-size:14px;color:var(--mute)}.lbl b{color:#111}.sheet .btn{margin-top:14px}
+/* mobile overflow fixes */
+body{overflow-x:clip}
+.two{grid-template-columns:minmax(0,1fr)}
+.two>*{min-width:0}
+.bar input{min-width:0}
+.facts{grid-template-columns:auto minmax(0,1fr)}
+.line label{flex-wrap:wrap}
+.line select{max-width:100%}
+@media(min-width:900px){.two{grid-template-columns:minmax(0,1fr) 400px}}
+@media(max-width:600px){
+  .hdr{flex-wrap:wrap;gap:4px 8px;padding:8px 16px}
+  .nav{order:3;width:100%;margin:0}
+  .nav a{padding:6px 10px}
+  .bagbtn{margin-left:auto}
+  .line{grid-template-columns:90px minmax(0,1fr);gap:12px}
+  .line img{width:90px}
+  .hero{padding:24px}
+  .row2{grid-template-columns:1fr}
+}
