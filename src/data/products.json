@@ -1,0 +1,441 @@
+[
+ {
+  "id": "p01",
+  "brand": "Thrift Dept",
+  "name": "Boxy Graphic Tee",
+  "category": "tees",
+  "price": 799,
+  "mrp": 1499,
+  "image": "/img/p01-black-1.svg",
+  "variants": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "colors": [
+   {
+    "key": "black",
+    "name": "Black",
+    "hex": "#1E1E20"
+   },
+   {
+    "key": "offwhite",
+    "name": "Off-white",
+    "hex": "#F6F4EF"
+   },
+   {
+    "key": "olive",
+    "name": "Olive",
+    "hex": "#5B6650"
+   }
+  ]
+ },
+ {
+  "id": "p02",
+  "brand": "Thrift Dept",
+  "name": "Oversized Hoodie",
+  "category": "hoodies",
+  "price": 1799,
+  "mrp": 3299,
+  "image": "/img/p02-navy-1.svg",
+  "variants": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "colors": [
+   {
+    "key": "navy",
+    "name": "Navy",
+    "hex": "#2E3A4C"
+   },
+   {
+    "key": "grey",
+    "name": "Grey",
+    "hex": "#8A8D91"
+   },
+   {
+    "key": "offwhite",
+    "name": "Off-white",
+    "hex": "#F6F4EF"
+   }
+  ]
+ },
+ {
+  "id": "p03",
+  "brand": "Kerb",
+  "name": "Cargo Joggers",
+  "category": "bottoms",
+  "price": 1499,
+  "mrp": 2999,
+  "image": "/img/p03-olive-1.svg",
+  "variants": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "colors": [
+   {
+    "key": "olive",
+    "name": "Olive",
+    "hex": "#5B6650"
+   },
+   {
+    "key": "black",
+    "name": "Black",
+    "hex": "#1E1E20"
+   },
+   {
+    "key": "sand",
+    "name": "Sand",
+    "hex": "#CDBA9B"
+   }
+  ]
+ },
+ {
+  "id": "p04",
+  "brand": "Kerb",
+  "name": "Wide-Leg Denim",
+  "category": "bottoms",
+  "price": 1999,
+  "mrp": 3999,
+  "image": "/img/p04-denim-1.svg",
+  "variants": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "colors": [
+   {
+    "key": "denim",
+    "name": "Denim blue",
+    "hex": "#4A6178"
+   },
+   {
+    "key": "black",
+    "name": "Black",
+    "hex": "#1E1E20"
+   },
+   {
+    "key": "grey",
+    "name": "Grey",
+    "hex": "#8A8D91"
+   }
+  ]
+ },
+ {
+  "id": "p05",
+  "brand": "Sole Society",
+  "name": "Chunky Runner",
+  "category": "sneakers",
+  "price": 3499,
+  "mrp": 6999,
+  "image": "/img/p05-offwhite-1.svg",
+  "variants": [
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "colors": [
+   {
+    "key": "offwhite",
+    "name": "Off-white",
+    "hex": "#F6F4EF"
+   },
+   {
+    "key": "rust",
+    "name": "Rust",
+    "hex": "#7B5B4B"
+   },
+   {
+    "key": "navy",
+    "name": "Navy",
+    "hex": "#2E3A4C"
+   }
+  ]
+ },
+ {
+  "id": "p06",
+  "brand": "Sole Society",
+  "name": "Canvas Lo-Top",
+  "category": "sneakers",
+  "price": 1299,
+  "mrp": 2199,
+  "image": "/img/p06-black-1.svg",
+  "variants": [
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "colors": [
+   {
+    "key": "black",
+    "name": "Black",
+    "hex": "#1E1E20"
+   },
+   {
+    "key": "offwhite",
+    "name": "Off-white",
+    "hex": "#F6F4EF"
+   },
+   {
+    "key": "olive",
+    "name": "Olive",
+    "hex": "#5B6650"
+   }
+  ]
+ },
+ {
+  "id": "p07",
+  "brand": "Loop",
+  "name": "Ribbed Beanie",
+  "category": "accessories",
+  "price": 399,
+  "mrp": 799,
+  "image": "/img/p07-navy-1.svg",
+  "variants": [
+   "One size"
+  ],
+  "colors": [
+   {
+    "key": "navy",
+    "name": "Navy",
+    "hex": "#2E3A4C"
+   },
+   {
+    "key": "grey",
+    "name": "Grey",
+    "hex": "#8A8D91"
+   },
+   {
+    "key": "offwhite",
+    "name": "Off-white",
+    "hex": "#F6F4EF"
+   }
+  ]
+ },
+ {
+  "id": "p08",
+  "brand": "Loop",
+  "name": "Canvas Tote",
+  "category": "accessories",
+  "price": 499,
+  "mrp": 999,
+  "image": "/img/p08-olive-1.svg",
+  "variants": [
+   "One size"
+  ],
+  "colors": [
+   {
+    "key": "olive",
+    "name": "Olive",
+    "hex": "#5B6650"
+   },
+   {
+    "key": "black",
+    "name": "Black",
+    "hex": "#1E1E20"
+   },
+   {
+    "key": "sand",
+    "name": "Sand",
+    "hex": "#CDBA9B"
+   }
+  ]
+ },
+ {
+  "id": "p09",
+  "brand": "Kerb",
+  "name": "Track Jacket",
+  "category": "jackets",
+  "price": 2499,
+  "mrp": 4999,
+  "image": "/img/p09-denim-1.svg",
+  "variants": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "colors": [
+   {
+    "key": "denim",
+    "name": "Denim blue",
+    "hex": "#4A6178"
+   },
+   {
+    "key": "black",
+    "name": "Black",
+    "hex": "#1E1E20"
+   },
+   {
+    "key": "grey",
+    "name": "Grey",
+    "hex": "#8A8D91"
+   }
+  ]
+ },
+ {
+  "id": "p10",
+  "brand": "Thrift Dept",
+  "name": "Vintage Wash Shirt",
+  "category": "shirts",
+  "price": 1199,
+  "mrp": 2399,
+  "image": "/img/p10-offwhite-1.svg",
+  "variants": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "colors": [
+   {
+    "key": "offwhite",
+    "name": "Off-white",
+    "hex": "#F6F4EF"
+   },
+   {
+    "key": "rust",
+    "name": "Rust",
+    "hex": "#7B5B4B"
+   },
+   {
+    "key": "navy",
+    "name": "Navy",
+    "hex": "#2E3A4C"
+   }
+  ]
+ },
+ {
+  "id": "p11",
+  "brand": "Sole Society",
+  "name": "High-Top Court",
+  "category": "sneakers",
+  "price": 4299,
+  "mrp": 8499,
+  "image": "/img/p11-black-1.svg",
+  "variants": [
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "colors": [
+   {
+    "key": "black",
+    "name": "Black",
+    "hex": "#1E1E20"
+   },
+   {
+    "key": "offwhite",
+    "name": "Off-white",
+    "hex": "#F6F4EF"
+   },
+   {
+    "key": "olive",
+    "name": "Olive",
+    "hex": "#5B6650"
+   }
+  ]
+ },
+ {
+  "id": "p12",
+  "brand": "Loop",
+  "name": "Utility Cap",
+  "category": "accessories",
+  "price": 349,
+  "mrp": 699,
+  "image": "/img/p12-navy-1.svg",
+  "variants": [
+   "One size"
+  ],
+  "colors": [
+   {
+    "key": "navy",
+    "name": "Navy",
+    "hex": "#2E3A4C"
+   },
+   {
+    "key": "grey",
+    "name": "Grey",
+    "hex": "#8A8D91"
+   },
+   {
+    "key": "offwhite",
+    "name": "Off-white",
+    "hex": "#F6F4EF"
+   }
+  ]
+ },
+ {
+  "id": "p13",
+  "brand": "Kerb",
+  "name": "Puffer Vest",
+  "category": "jackets",
+  "price": 2799,
+  "mrp": 5599,
+  "image": "/img/p13-olive-1.svg",
+  "variants": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "colors": [
+   {
+    "key": "olive",
+    "name": "Olive",
+    "hex": "#5B6650"
+   },
+   {
+    "key": "black",
+    "name": "Black",
+    "hex": "#1E1E20"
+   },
+   {
+    "key": "sand",
+    "name": "Sand",
+    "hex": "#CDBA9B"
+   }
+  ]
+ },
+ {
+  "id": "p14",
+  "brand": "Thrift Dept",
+  "name": "Striped Rugby Tee",
+  "category": "tees",
+  "price": 999,
+  "mrp": 1799,
+  "image": "/img/p14-denim-1.svg",
+  "variants": [
+   "S",
+   "M",
+   "L",
+   "XL"
+  ],
+  "colors": [
+   {
+    "key": "denim",
+    "name": "Denim blue",
+    "hex": "#4A6178"
+   },
+   {
+    "key": "black",
+    "name": "Black",
+    "hex": "#1E1E20"
+   },
+   {
+    "key": "grey",
+    "name": "Grey",
+    "hex": "#8A8D91"
+   }
+  ]
+ }
+]

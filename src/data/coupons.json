@@ -1,0 +1,8 @@
+[
+ {"code":"FLAT200","title":"₹200 off","description":"Flat ₹200 off on your order","type":"flat","value":200,"minOrder":1500,"expiry":"2027-03-31","terms":"One coupon per order."},
+ {"code":"FLAT500","title":"₹500 off","description":"Flat ₹500 off on big hauls","type":"flat","value":500,"minOrder":4000,"expiry":"2027-03-31","terms":"Valid on orders of ₹4,000 or more."},
+ {"code":"EXTRA15","title":"15% off, up to ₹300","description":"15% off, capped at ₹300","type":"percent","value":15,"cap":300,"minOrder":1000,"expiry":"2027-02-28","terms":"Discount is capped at ₹300."},
+ {"code":"STREET10","title":"10% off, up to ₹150","description":"10% off on small orders","type":"percent","value":10,"cap":150,"minOrder":500,"expiry":"2027-06-30","terms":"Discount is capped at ₹150."},
+ {"code":"BIG25","title":"25% off, up to ₹1,000","description":"25% off, capped at ₹1,000","type":"percent","value":25,"cap":1000,"minOrder":5000,"expiry":"2027-01-31","terms":"Discount is capped at ₹1,000."},
+ {"code":"OLDIE","title":"₹100 off","description":"Flat ₹100 off","type":"flat","value":100,"minOrder":300,"expiry":"2026-12-01","terms":"Expired offer, kept to test expiry handling."}
+]
