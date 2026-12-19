@@ -15,13 +15,13 @@ const Swatches = ({ colors, active, onPick, large }) => (
   </div>)
 
 function ProductCard({ p, wished, onWish, onAdd }) {
-  const [ci, setCi] = useState(0)
+  const [ci, setCi] = useState(0), [alt, setAlt] = useState(false)
   const c = p.colors[ci]
   return (<article className="card">
-    <div className="imgwrap">
+    <div className={alt ? 'imgwrap alt' : 'imgwrap'} onClick={() => setAlt((a) => !a)}>
       <Img className="im1" src={imgFor(p.id, c.key, 1)} alt={`${p.brand} ${p.name} in ${c.name}`} loading="lazy" />
       <Img className="im2" src={imgFor(p.id, c.key, 2)} alt="" aria-hidden="true" loading="lazy" />
-      <button className={wished ? 'heart on' : 'heart'} aria-pressed={wished} aria-label={`Wishlist ${p.name}`} onClick={() => onWish(p.id)}>
+      <button className={wished ? 'heart on' : 'heart'} aria-pressed={wished} aria-label={`Wishlist ${p.name}`} onClick={(e) => { e.stopPropagation(); onWish(p.id) }}>
         <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.2l7.8-7.7 1-1.1a5.5 5.5 0 0 0 0-7.8z" fill={wished ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="2" /></svg>
       </button>
     </div>
@@ -64,7 +64,7 @@ export default function Listing() {
   }, [sort, cat, q, wish])
   const add = (p, ci, size) => { dispatch({ type: 'ADD', product: p, color: p.colors[ci], variant: size }); setPick(null); setToast(`${p.name} (${p.colors[ci].name}, ${size}) added to bag`) }
 
-  return (<section className="wrap">
+  return (<section className="wrap listing">
     <div className="hero"><h1 className="big">Everyday essentials, delivered fast.</h1>
       <p className="sub">Tees, hoodies, denim and sneakers from four independent labels. Up to {maxOff}% off.</p>
       <a className="btn" href="#shop">Shop now</a></div>

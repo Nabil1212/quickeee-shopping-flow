@@ -1,3 +1,4 @@
+import useMedia from '../utils/useMedia.js'
 import Steps from '../components/Steps.jsx'
 import { useEffect, useRef, useState } from 'react'
 import { Link, Navigate, useNavigate } from 'react-router-dom'
@@ -15,6 +16,7 @@ const METHODS = [['upi', 'UPI'], ['card', 'Card'], ['net', 'Net banking'], ['cod
 
 export default function Checkout() {
   const { items, coupon, totals: t, dispatch } = useBag()
+  const wide = useMedia('(min-width: 768px)')
   const nav = useNavigate(), busy = useRef(false), timer = useRef(), stageTimer = useRef()
   const [addrs, setAddrs] = useState(saved), [addrId, setAddrId] = useState(1), [pickAddr, setPickAddr] = useState(false)
   const [newA, setNewA] = useState(null)
@@ -105,7 +107,7 @@ export default function Checkout() {
       </section>
     </div>
     <aside className="panel sticky">
-      <details open={typeof window !== 'undefined' && window.innerWidth >= 900}><summary>Price details</summary><PriceBreakdown t={t} coupon={coupon} /></details>
+      <details open={wide}><summary>Price details</summary><PriceBreakdown t={t} coupon={coupon} /></details>
       {coupon && !t.couponValid && <p className="err" role="alert">{coupon.code} is not applied: {t.couponError}. <Link to="/bag" className="link">Review bag</Link></p>}
       {fail && <p className="err" role="alert">{fail}</p>}
       <button className="btn full" disabled={!valid || processing} aria-busy={processing} onClick={pay}>
